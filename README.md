@@ -3,25 +3,23 @@
 ## 1. Project Overview
 The Subscription Revenue Management System is a database project developed using MySQL. It manages customer details, subscription plans, subscriptions, invoices, payments, refunds and cancellations.
 
-The project demonstrates how SQL can be used to store, manage and retrieve subscription-related information.
-
-## 2. Features
+## 2. Project Features
 - Manage customer information.
 - Maintain subscription plans and prices.
-- Track customer subscriptions and subscription history.
-- Manage invoices and payment records.
+- Track subscriptions and subscription history.
+- Manage invoices and payments.
 - Record refunds and cancellations.
 - Generate revenue reports using SQL queries.
-- Use GROUP BY, HAVING, JOIN and aggregate functions.
 - Implement stored procedures and triggers.
 
 ## 3. Technology Stack
-- Database: MySQL
-- Language: SQL
-- Tool: MySQL Workbench
+- Database Management System: MySQL 8.0
+- Query Language: SQL
+- Working Environment: MySQL 8.0 Command Line Client
+- Operating System: Windows
 
 ## 4. Database Tables
-The project contains the following 8 tables:
+The project contains 8 tables:
 1. Customers
 2. Subscription_Plans
 3. Subscriptions
@@ -31,30 +29,48 @@ The project contains the following 8 tables:
 7. Refunds
 8. Cancellations
 
-## 5. Setup and Run Instructions
-1. Install MySQL Server and MySQL Workbench.
-2. Open MySQL Workbench and connect to your MySQL server.
-3. Open and execute the SQL files in the following order:
-   - Create_Tables.sql
-   - Insert_Values.sql
-   - Project_Queries.sql
-4. Run the queries to view the results.
+## 5. SQL Concepts Used
+- CREATE, INSERT, UPDATE and DELETE
+- Aggregate Functions
+- GROUP BY and HAVING
+- INNER JOIN
+- Stored Procedures (IN, OUT and INOUT)
+- Triggers
 
-## 6. Environment Variables
-No environment variables are required because this project uses a local MySQL database.
+## 6. Setup and Run Instructions
+1. Install MySQL Server 8.0.
+2. Open MySQL 8.0 Command Line Client.
+3. Log in using your MySQL password.
+4. Create the database:
 
-## 7. API and Database Notes
-This is a database-only SQL project. It does not currently use any external APIs or backend services.
+   `CREATE DATABASE subscription_db;`
 
-Database name: `subscription_db`
+5. Select the database:
 
-## 8. Project Documentation
-Refer to `Project_Documentation.pdf` for the complete project documentation, SQL queries and outputs.
+   `USE subscription_db;`
 
-## 9. Team Member Contributions
-**Team Member:** [Your Name]
+6. Execute the table creation statements.
+7. Insert the sample records.
+8. Execute the SQL queries, stored procedures and triggers.
 
-**Contribution:** Database design, table creation, sample data insertion, SQL queries, stored procedures, triggers and project documentation.
+## 7. Environment Variables
+No environment variables are required for this database-only project.
 
-## 10. Conclusion
-This project demonstrates the use of MySQL concepts to manage subscription-related data and generate useful revenue information through SQL queries.
+## 8. API and Database Notes
+- Database Name: `subscription_db`
+- Database: MySQL 8.0
+- External APIs: Not used
+- Backend Framework: Not used
+
+## 9. Project Documentation
+Complete project documentation, including SQL queries and outputs:
+
+`Subscription_Revenue_Management_System.pdf`
+
+## 10. Team Member Contributions
+**Team Member:** Gattu Nithin
+
+**Contribution:** Database design, table creation, sample data insertion, SQL query development, stored procedures, triggers and project documentation.
+
+## 11. Conclusion
+This project demonstrates the use of MySQL concepts to manage subscription-related data and generate revenue reports through SQL queries.
